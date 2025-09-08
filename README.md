@@ -34,9 +34,9 @@
 - เครื่องปริ้น Thermal ติดตั้งไดรเวอร์เรียบร้อย (เช่น AS240-BT)
 - ไลบรารี Python:
 
-
+```
 pip install TikTokLive pywin32
-
+```
 
 ---
 
